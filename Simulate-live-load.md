@@ -26,6 +26,7 @@ To use it as part of the Ultimate Demo, follow these steps:
         min_wait=2000
         max_wait=3000
     ```
+    Save the file in a directory where you will run Locust from.
 
 3. Run Locust in a console window:
 
@@ -33,3 +34,8 @@ To use it as part of the Ultimate Demo, follow these steps:
      `locust -f <CONFIG FILE NAME> --host=<REST API URL>`
 
      `e.g. locust -f test.py --host=http://cf-demo-jack.cfapps.io`
+
+4. Log into your local Locust (that you just started) with your browser:
+
+      `http://127.0.0.1:8089`
+
