@@ -26,7 +26,7 @@ To use it as part of the Ultimate Demo, follow these steps:
         min_wait=2000
         max_wait=3000
     ```
-    Save the file in a directory where you will run Locust from.
+    Save the file in a directory where you are to run Locust from.
 
 3. Run Locust in a console window:
 
