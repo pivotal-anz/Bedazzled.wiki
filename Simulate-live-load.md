@@ -8,6 +8,7 @@ To use it as part of the Ultimate Demo, follow these steps:
     See:  http://docs.locust.io/en/latest/installation.html
 
 2. Prepare a configuration script:
+
     See:  http://docs.locust.io/en/latest/installation.html
 
     from locust import HttpLocust, TaskSet, task
