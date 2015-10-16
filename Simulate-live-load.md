@@ -9,6 +9,7 @@ To use it as part of the Ultimate Demo, follow these steps:
 
 2. Prepare a configuration script:
 
+    ```
     See:  http://docs.locust.io/en/latest/installation.html
 
     from locust import HttpLocust, TaskSet, task
@@ -24,7 +25,7 @@ To use it as part of the Ultimate Demo, follow these steps:
         task_set = UserBehavior
         min_wait=2000
         max_wait=3000
-
+    ```
 
 
 
