@@ -39,7 +39,7 @@ To use it as part of the Ultimate Demo, follow these steps:
 
       `http://127.0.0.1:8089`
 
-![](/Users/jacquesmalan/Desktop/sk1.png)
+![](/Users/jacquesmalan/Desktop/sk1.png )
 
 5. Set the number of clients and the start rate of the clients and press go.
 
