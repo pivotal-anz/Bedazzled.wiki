@@ -7,7 +7,7 @@ To use it as part of the Ultimate Demo, follow these steps:
 1. Install Locust on your demo client machine:
     See:  http://docs.locust.io/en/latest/installation.html
 
-2. Prepare a configuration script test.py:
+2. Prepare a configuration script `test.py`:
 
     ```
     See:  http://docs.locust.io/en/latest/installation.html
@@ -27,5 +27,9 @@ To use it as part of the Ultimate Demo, follow these steps:
         max_wait=3000
     ```
 
+3. Run Locust in a console window:
 
+   From a console window run Locust with the following command and parameters;
+     `locust -f <CONFIG FILE NAME> --host=<REST API URL>`
 
+     `e.g. locust -f test.py --host=http://cf-demo-jack.cfapps.io`
