@@ -7,7 +7,7 @@ To use it as part of the Ultimate Demo, follow these steps:
 1. Install Locust on your demo client machine:
     See:  http://docs.locust.io/en/latest/installation.html
 
-2. Prepare a configuration script:
+2. Prepare a configuration script test.py:
 
     ```
     See:  http://docs.locust.io/en/latest/installation.html
