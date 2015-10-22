@@ -19,7 +19,7 @@ To use it as part of the Ultimate Demo, follow these steps:
 
         @task(1)
         def index(self):
-            self.client.get("/")
+            self.client.get("/quote/EMC")
 
     class WebsiteUser(HttpLocust):
         task_set = UserBehavior
@@ -33,7 +33,7 @@ To use it as part of the Ultimate Demo, follow these steps:
    From a console window run Locust with the following command and parameters;
      `locust -f <CONFIG FILE NAME> --host=<REST API URL>`
 
-     `e.g. locust -f test.py --host=http://cf-demo-jack.cfapps.io`
+     `e.g. locust -f test.py --host=http://quotes.pcf-demo.com`
 
 4. Log into your local Locust (that you just started) with your browser:
 
