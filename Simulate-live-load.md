@@ -23,8 +23,8 @@ To use it as part of the Ultimate Demo, follow these steps:
 
     class WebsiteUser(HttpLocust):
         task_set = UserBehavior
-        min_wait=2000
-        max_wait=3000
+        min_wait=5000
+        max_wait=7000
     ```
     Save the file in a directory where you are to run Locust from.
 
@@ -33,7 +33,7 @@ To use it as part of the Ultimate Demo, follow these steps:
    From a console window run Locust with the following command and parameters;
      `locust -f <CONFIG FILE NAME> --host=<REST API URL>`
 
-     `e.g. locust -f test.py --host=http://quotes.pcf-demo.com`
+     `e.g. locust -f test.py --host=http://bedazzled-python-quote-apppy.pcfdemo.info`
 
 4. Log into your local Locust (that you just started) with your browser:
 
