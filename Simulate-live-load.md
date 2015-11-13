@@ -35,10 +35,14 @@ To use it as part of the Ultimate Demo, follow these steps:
 
      `e.g. locust -f test.py --host=http://bedazzled-python-quote-apppy.pcfdemo.info`
 
-4. Log into your local Locust (that you just started) with your browser:
+4.  Ensure that the bedazzled python quote application is running in PCF (at least one instance)
+
+5. Log into your local Locust (that you just started) with your browser:
 
       `http://127.0.0.1:8089`
 
-5. Set the number of clients and the start rate of the clients and press go.
+6. Set the number of clients and the start rate of the clients and press go.
+
+* place a good load on the bedazzled python application (approx. 200 client instances).  Show the CPU usage in the apps manager.  Add an instance and demonstrate the same transaction rate in locust, then have at the CPU across the two instances.  PCF will load balance across the two instances.  be a little patient, the statistics take some time to update..
 
 Voila, Locust will then spin up the test clients and the transaction flow will start...
