@@ -1,4 +1,4 @@
-Locust is the tool that is used in the demo to simulate high volume work loads.  Locust can be configured to start one or many (up to thousands) of client that make REST calls to a specified set of URLs. it is thus a convinient way of creating and managing consumption work loads against the trader client.
+Locust is the tool that is used in the demo to simulate high volume work loads.  Locust can be configured to start one or many (up to thousands) of client that make REST calls to a specified set of URLs. it is thus a convenient way of creating and managing consumption work loads against the trader client.
 
 More information about Locust can be found here: [http://locust.io/]
 
