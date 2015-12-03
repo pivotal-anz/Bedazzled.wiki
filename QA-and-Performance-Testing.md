@@ -1,15 +1,15 @@
 # Needed systems / software
-i.	PCF with CI / CD concourse working properly in your environment.
-ii.	Java editor
-iii.	Git client / CLI
+i.	* PCF with CI / CD concourse working properly in your environment.
+ii.	* Java editor
+iii.	* Git client / CLI
 
 
 # Prep
-i.	Ensure that the Trader app is up and working in your environment
-ii.	Ensure that Concourse is fully operational
-iii.	Ensure that the code snippet in in the “Genesis” sate (origional)
+i.	* Ensure that the Trader app is up and working in your environment
+ii.	* Ensure that Concourse is fully operational
+iii.	* Ensure that the code snippet in in the “Genesis” sate (origional)
 
-# Runbook
+# Background
 
 ## Preamble about Test Driven Development;
 ### Is a software dev process that relies on the repetition of a very short development cycle.
@@ -25,16 +25,16 @@ iii.	Ensure that the code snippet in in the “Genesis” sate (origional)
 * refactor code
 * rinse / repeat
 
-3.	Performance testing is good practice when using CI because there are no humans who will notice if code changes have had an adverse effect on the performance of the application.
-
-4.	Display the code snippet in the editor
-5.	Make the change to the code that will cause a test failure condition
-6.	Git Push the code
-7.	Wait for the CI process to conclude (the test will be run by the Maven process as part of the checkout)
-8.	Show the test failure result
-9.	Correct the code
-10.	Git Push the code
-11.	Wait for the CI process to conclude 
-12.	Show the test result (success)
-13.	Show the performance testing process
-14.	Show the performance 
+# Runbook
+Performance testing is good practice when using CI because there are no humans who will notice if code changes have had an adverse effect on the performance of the application.
+* Display the code snippet in the editor
+* Make the change to the code that will cause a test failure condition
+* Git Push the code
+* Wait for the CI process to conclude (the test will be run by the Maven process as part of the checkout)
+* Show the test failure result
+* Correct the code
+* Git Push the code
+* Wait for the CI process to conclude 
+* Show the test result (success)
+* Show the performance testing process
+* Show the performance 
