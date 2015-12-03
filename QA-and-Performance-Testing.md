@@ -1,23 +1,23 @@
-## Needed systems / software
+# Needed systems / software
 i.	PCF with CI / CD concourse working properly in your environment.
 ii.	Java editor
 iii.	Git client / CLI
 
 
-## Prep
+# Prep
 i.	Ensure that the Trader app is up and working in your environment
 ii.	Ensure that Concourse is fully operational
 iii.	Ensure that the code snippet in in the “Genesis” sate (origional)
 
-Runbook
+# Runbook
 
-### Preamble about Test Driven Development;
-* * 1. Is a software dev process that relies on the repetition of a very short development cycle.
+## Preamble about Test Driven Development;
+### Is a software dev process that relies on the repetition of a very short development cycle.
 * first write the test cases that define the story.
 * write the minimum code to pass the test
 * refactor code to acceptable standards
 
-2. The code improvement process detailed as follows;
+### The code improvement process detailed as follows;
 * add the test(s) describing new functionality
 * run all the tests (assume new will fail)
 * write code to address the failing tests
