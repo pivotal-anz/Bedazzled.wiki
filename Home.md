@@ -1,3 +1,3 @@
 Welcome to the Bedazzled wiki!
 
-See the subsections for instructions on various parts of the demo.
+See the subsections (hotlinks on the right) for instructions on various parts of the demo.
