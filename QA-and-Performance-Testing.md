@@ -1,13 +1,13 @@
 # Needed systems / software
-i.	* PCF with CI / CD concourse working properly in your environment.
-ii.	* Java editor
-iii.	* Git client / CLI
+* PCF with CI / CD concourse working properly in your environment.
+* Java editor
+* Git client / CLI
 
 
 # Prep
-i.	* Ensure that the Trader app is up and working in your environment
-ii.	* Ensure that Concourse is fully operational
-iii.	* Ensure that the code snippet in in the “Genesis” sate (origional)
+* Ensure that the Trader app is up and working in your environment
+* Ensure that Concourse is fully operational
+* Ensure that the code snippet in in the “Genesis” sate (origional)
 
 # Background
 
