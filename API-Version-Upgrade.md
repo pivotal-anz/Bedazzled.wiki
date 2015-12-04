@@ -24,3 +24,7 @@ def get_quote_v2(company_symbol):
     #print tot
     return quote_ret_val + " New version 2 enriched_data"
 ```
+3. Do another `cf push` and show how the original URL calls still work ** need to update for Blue/green **
+4. Once the new version of the app is pushed hit the URL with `/v2/quote/emc` at the end
+5. Highlight the new text at the end showing this is output from the new version
+
