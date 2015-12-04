@@ -1,10 +1,10 @@
 This demonstration component showcases the ability to deploy a new version of an API micro service whilst running the old as well.
 
-This demo builds from the Bedazzled Python Quote App used for the scaling demo.
+This demo builds from the Bedazzled Python Quote App (https://github.com/pivotal-anz/Bedazzled-python-quote-app) used for the scaling demo.
 
-Demo Steps
+Demo Steps:
 
-1. Clone the repo:
+1. Clone the repo (if not already on your system): https://github.com/pivotal-anz/Bedazzled-python-quote-app
 2. Ensure the `manifest.yml` suits your demo (e.g. you might want a static URL)
 3. Do a `cf push` and then show the app by hitting the url with `/quote/emc` at the end
 4. Go into the source of `bedazzled-python-quote-app.py` and add the following code block before the line `
@@ -27,4 +27,3 @@ def get_quote_v2(company_symbol):
 3. Do another `cf push` and show how the original URL calls still work ** need to update for Blue/green **
 4. Once the new version of the app is pushed hit the URL with `/v2/quote/emc` at the end
 5. Highlight the new text at the end showing this is output from the new version
-
