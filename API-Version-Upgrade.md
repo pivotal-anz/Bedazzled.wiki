@@ -5,7 +5,7 @@ This demo builds from the Bedazzled Python Quote App (https://github.com/pivotal
 Demo Steps:
 
 1. Clone the repo (if not already on your system): https://github.com/pivotal-anz/Bedazzled-python-quote-app
-2. Ensure the `manifest.yml` suits your demo (e.g. you might need to change the URL to suit your environment)
+2. Ensure the `manifest.yml` suits your demo (e.g. you might need to change the URL to suit your environment). If you make changes, remember to make complimentary changes to `blue-green-deploy.sh`
 3. Do a `cf push` and then show the app by hitting the url with `/quote/emc` at the end
 4. Go into the source of `bedazzled-python-quote-app.py` and add the following code block before the line `
 port = os.getenv('PORT', '5000')`:
