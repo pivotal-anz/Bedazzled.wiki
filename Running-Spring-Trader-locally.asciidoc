@@ -1,0 +1,43 @@
+# Running Spring Trader locally
+
+. Start the Spring Cloud Services as documented here [Deploying Spring Cloud Services](https://github.com/pivotal-anz/cf-SpringBootTrader/blob/master/spring-services/README.adoc)
++
+. Compile the SpringBootTrader microservices
++
+----
+$ cd cf-SpringBootTrader
+$ ./gradlew build
+----
++
+. Start accounts service (open a different terminal for each service)
++
+----
+$ cd springboottrades-accounts
+$ mvn spring-boot:run
+----
++
+. Start accounts service 
++
+----
+$ cd springboottrades-quotes
+$ mvn spring-boot:run
+----
++
+. Start portfolio service 
++
+----
+$ cd springboottrades-portfolio
+$ mvn spring-boot:run
+----
++
+. Start web UI 
++
+----
+$ cd springboottrades-portfolio
+$ mvn spring-boot:run
+----
++
+. Check each service is registered in Eureka by going to http://localhost:8761/eureka
++
+. Go to http://localhost:8080 to access the SpringTrader application
++
