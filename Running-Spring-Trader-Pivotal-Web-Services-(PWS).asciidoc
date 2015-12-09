@@ -1,0 +1,46 @@
+# Running Spring Trader on PWS
+
+. Get the SpringTrader repo
++
+----
+$ git clone https://github.com/pivotal-anz/cf-SpringBootTrader.git
+$ cd SpringBootTrader
+----
++
+. Log into PWS on https://run.pivotal.io
++
+----
+$ cf login -a api.run.pivotal.io
+----
++
+. Push the Spring Cloud Services
++
+----
+$ cf push spring-services/manifest-services.yml
+----
++
+. Take note of the routes created and edit the file `create_pws.sh` accordingly or run the commands below to create User Provided Services for your microservices to bind to
++
+----
+$ cf cups config-server -p '{"uri":"http://config-server-ush.cfapps.io"}'
+$ cf cups discovery-service -p '{"uri":"http://discovery-service-riverine-sympodium.cfapps.io"}'
+$ cf cups circuit-breaker-dashboard -p '{"uri":"http://circuit-breaker-dashboard-cochleate-sniveler.cfapps.io"}'
+----
++
+. In the Pivotal Cloud Foundry App Manager console, click on the link for the *Config Server*. Once the service is initialized and the web form appears, paste https://github.com/pivotal-anz/cf-SpringBootTrader-config.git into the *Git URI* field and click *Submit*.
+
+. Also click on the links for the *Service Registry* and *Circuit Breaker*. Make sure the services are finished initializing before you proceed. 
+
++
+. Push the microservices
++
+----
+cf push -f springboottrades-quotes/build/manifest.yml
+cf push -f springboottrades-portfolio/build/manifest.yml
+cf push -f springboottrades-accounts/build/manifest.yml
+cf push -f springboottrades-web/build/manifest.yml
+----
++
+. Verify the apps have been registered in the Service Registry
+
+. Click on the Web Trader application 
