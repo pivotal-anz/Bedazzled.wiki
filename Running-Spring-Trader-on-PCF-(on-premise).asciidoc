@@ -39,7 +39,7 @@ cf push -f springboottrades-accounts/build/manifest.yml
 cf push -f springboottrades-web/build/manifest.yml
 ----
 +
-. Spring Cloud Services can add the certificate for you automatically. For this to work, you must set the CF_TARGET environment variable on your application to the API endpoint of your Elastic Runtime instance:
+. If using self-signed SSL certificate, Spring Cloud Services can add the certificate for you automatically. For this to work, you must set the CF_TARGET environment variable on your application to the API endpoint of your Elastic Runtime instance:
 +
 ----
 $ cf set-env accounts CF_TARGET https://api.YOUR_PCF_DOMAIN.TLD
