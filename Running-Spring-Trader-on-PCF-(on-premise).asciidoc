@@ -1,0 +1,45 @@
+# Running Spring Trader on PCF (on-premise)
+
+. Get the SpringTrader repo
++
+----
+$ git clone https://github.com/pivotal-anz/cf-SpringBootTrader.git
+$ cd SpringBootTrader
+----
++
+
+. Log into PCF on https://run.YOUR_PCF_DOMAIN.TLD
++
+----
+$ cf login -a api.run.YOUR_PCF_DOMAIN.TLD
+----
++
+
+. Create the Spring Cloud Service Instances and DB instance
++
+----
+$ cf cs p-circuit-breaker-dashboard standard circuit-breaker-dashboard
+$ cf cs p-service-registry standard discovery-service
+$ cf cs p-config-server standard config-server
+$ cf cs p-mysql 100mb-dev traderdb
+----
++
+
+. Give a moment for the Spring Cloud Services to finish initialization before pushing apps. 
+
+. In the Pivotal Cloud Foundry App Manager console, click on the *Manage* links for the *Config Server*. Once the service is initialized and the web form appears, paste https://github.com/pivotal-anz/cf-SpringBootTrader-config.git into the *Git URI* field and click *Submit*.
+. Also click on the *Manage* links for the *Service Registry* and *Circuit Breaker*. Make sure the services are finished initializing before you proceed.
+
+. Push the microservices
++
+----
+cf push -f springboottrades-quotes/build/manifest.yml
+cf push -f springboottrades-portfolio/build/manifest.yml
+cf push -f springboottrades-accounts/build/manifest.yml
+cf push -f springboottrades-web/build/manifest.yml
+----
++
+
+. Verify the apps have been registered in the Service Registry
+
+. Click on the Web Trader application 
