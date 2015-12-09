@@ -5,6 +5,7 @@
 . Compile the SpringBootTrader microservices
 +
 ----
+$ git clone https://github.com/pivotal-anz/cf-SpringBootTrader.git
 $ cd cf-SpringBootTrader
 $ ./gradlew build
 ----
