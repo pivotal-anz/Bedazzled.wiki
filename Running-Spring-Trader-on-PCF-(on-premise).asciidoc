@@ -39,7 +39,25 @@ cf push -f springboottrades-accounts/build/manifest.yml
 cf push -f springboottrades-web/build/manifest.yml
 ----
 +
+. Spring Cloud Services can add the certificate for you automatically. For this to work, you must set the CF_TARGET environment variable on your application to the API endpoint of your Elastic Runtime instance:
++
+----
+$ cf set-env accounts CF_TARGET https://api.YOUR_PCF_DOMAIN.TLD
+$ cf set-env portfolio CF_TARGET https://api.YOUR_PCF_DOMAIN.TLD
+$ cf set-env quotes CF_TARGET https://api.sys.YOUR_PCF_DOMAIN.TLD
+$ cf set-env webtrader CF_TARGET https://api.YOUR_PCF_DOMAIN.TLD
+----
++
 
+. Restage the apps
++
+----
+$ cf restage accounts
+$ cf restage portfolio
+$ cf restage quotes
+$ cf restage webtrader
+
+----
 . Verify the apps have been registered in the Service Registry
 
 . Click on the Web Trader application 
