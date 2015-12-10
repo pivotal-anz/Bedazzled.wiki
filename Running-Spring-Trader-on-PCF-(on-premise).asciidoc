@@ -1,5 +1,7 @@
 # Running Spring Trader on PCF (on-premise)
 
+> Ensure Spring Cloud Services are installed on your PivotalCF deployment and are available in the developer market place. To install Spring Cloud Services refer to http://docs.pivotal.io/spring-cloud-services/installation.html
+
 . Get the SpringTrader repo
 +
 ----
