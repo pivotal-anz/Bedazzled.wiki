@@ -7,6 +7,12 @@ $ git clone https://github.com/pivotal-anz/cf-SpringBootTrader.git
 $ cd SpringBootTrader
 ----
 +
+. Build the project
++
+----
+$ ./gradlew build
+----
++
 
 . Log into PCF on https://run.YOUR_PCF_DOMAIN.TLD
 +
